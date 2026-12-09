@@ -1,0 +1,154 @@
+
+/* Página inteira */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5efff;
+    margin: 0;
+    padding: 30px 15px;
+    color: #40364d;
+}
+
+/* Área principal */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Nome do site */
+h1 {
+    color: #8055a5;
+    font-size: 38px;
+}
+
+/* Títulos */
+h2 {
+    color: #8055a5;
+}
+
+/* Cartões das doações */
+.card-doacao {
+    background-color: white;
+    max-width: 380px;
+    margin: 25px auto;
+    padding: 22px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(100, 65, 130, 0.12);
+    box-sizing: border-box;
+}
+
+/* Fotos */
+.card-doacao img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Links e botões */
+a, button {
+    display: inline-block;
+    background-color: #a47ac8;
+    color: white;
+    padding: 11px 18px;
+    margin: 8px 4px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Efeito ao passar o mouse */
+a:hover, button:hover {
+    background-color: #8055a5;
+}
+
+/* Botão de excluir */
+.card-doacao button {
+    background-color: #d47b9b;
+}
+
+.card-doacao button:hover {
+    background-color: #b9577a;
+}
+
+/* Formulário de exclusão */
+.card-doacao form {
+    margin-top: 10px;
+}
+
+/* Cartão do formulário de publicação */
+.form-publicacao {
+    background-color: white;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(100, 65, 130, 0.12);
+    box-sizing: border-box;
+}
+
+/* Título do formulário */
+.form-publicacao h2 {
+    margin-bottom: 25px;
+}
+
+/* Cada campo do formulário */
+.form-publicacao .campo {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+/* Nome dos campos */
+.form-publicacao label {
+    display: block;
+    margin-bottom: 8px;
+    color: #594b65;
+    font-weight: bold;
+}
+
+/* Caixas de texto */
+.form-publicacao input,
+.form-publicacao textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8c7e8;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Área de descrição */
+.form-publicacao textarea {
+    height: 110px;
+    resize: vertical;
+}
+
+/* Campo de foto */
+.form-publicacao input[type="file"] {
+    background-color: #faf7ff;
+}
+
+/* Botão publicar */
+.form-publicacao button {
+    width: 100%;
+    margin: 15px 0;
+    font-size: 16px;
+}
+
+/* Mensagem de resultado */
+.form-publicacao .mensagem {
+    color: #8055a5;
+    font-weight: bold;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 600px) {
+    .form-publicacao {
+        width: 100%;
+        padding: 20px;
+    }
+}
+
